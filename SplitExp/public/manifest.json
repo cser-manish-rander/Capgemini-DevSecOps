@@ -1,0 +1,22 @@
+{
+  "short_name": "SplitExp",
+  "name": "SplitExp - Splitwise Clone",
+  "description": "A modern, mobile-friendly app to split expenses with friends and groups.",
+  "icons": [
+    {
+      "src": "/logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#121212",
+  "theme_color": "#1cc29f",
+  "display": "standalone",
+  "orientation": "portrait"
+}
